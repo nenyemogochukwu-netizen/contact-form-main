@@ -1,0 +1,158 @@
+/* - Green 200 (lighter): hsl(148, 38%, 91%)
+- Green 600 (medium): hsl(169, 82%, 27%)
+- Red: hsl(0, 66%, 54%)
+
+### Neutral
+
+- White: hsl(0, 0%, 100%)
+- Grey 500 (medium): hsl(186, 15%, 59%)
+- Grey 900 (darker): hsl(187, 24%, 22%) */
+
+/* ======================
+   RESET
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ======================
+   MOBILE FIRST
+====================== */
+
+body {
+  background: #c8d8d1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-items: center; */
+  padding: 40px 16px;
+}
+
+.form-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  padding: 32px 24px;
+  border-radius: 12px;
+  /* align-items: center; */
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 24px;
+  color: #1f3d36;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #1f3d36;
+}
+
+.required {
+  color: #0c7a5c;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cfd8d5;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #0c7a5c;
+}
+
+textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+/* Radio Buttons */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radio-option {
+  border: 1px solid #cfd8d5;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Checkbox */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  background: #0c7a5c;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Error styles */
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.input-error {
+  border-color: red !important;
+}
+
+/* ======================
+   DESKTOP
+====================== */
+@media (min-width: 768px) {
+
+  .name-row {
+    display: flex;
+    gap: 16px;
+  }
+
+  .name-row .form-group {
+    flex: 1;
+  }
+
+  .radio-group {
+    flex-direction: row;
+  }
+
+  .radio-option {
+    flex: 1;
+    justify-content: center;
+  }
+}
